@@ -29,6 +29,8 @@ Long term, I intend to contribute to the frontiers of robotics generalization an
 
 # News
 
+- *Oct. 2026*: Our paper [Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues](https://arxiv.org/abs/2611.06899) was accepted at the NeurIPS 2026 Workshop on GlobalSouthAI.
+
 - *Aug. 2026*: Presented a poster on "Adaptive Low-Light Enhancement for Road Anomaly Detection: A Multi-Architecture Benchmark and Edge Deployment Study" at Deep Learning Indaba 2026.
 
 - *Jun. 2026*: Our poster on [A Stone Against Goliath: Beating Occlusion Without LiDAR on Resource-Constrained Robots](https://icml.cc/virtual/2026/76538) was accepted at the WiML Symposium, ICML 2026.
