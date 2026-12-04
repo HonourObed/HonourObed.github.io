@@ -20,7 +20,7 @@ redirect_from:
 # About Me
 Hey, I'm Obed Honour Eje, a final-year Mechatronics Engineering undergraduate at the Federal University of Technology Minna, Nigeria.
 
-I'm currently Independent Researcher at [ML Collective](https://mlcollective.org/) and a Research Intern at the [Advanced Engineering Innovation Research Group](https://aeirg.com.ng/), FUTMinna, under [Dr. Taliha Folorunsho](https://scholar.google.com/citations?user=WeMXps0AAAAJ&hl=en) and [Dr. Jibril Abdullahi Bala](https://scholar.google.com/citations?user=EPv13M8AAAAJ&hl=en). My work broadly covers intelligent autonomous systems and their deployment in resource-constrained environments.
+I'm currently an Independent Researcher at [ML Collective](https://mlcollective.org/) and a Research Intern at the [Advanced Engineering Innovation Research Group](https://aeirg.com.ng/), FUTMinna, under [Dr. Taliha Folorunsho](https://scholar.google.com/citations?user=WeMXps0AAAAJ&hl=en) and [Dr. Jibril Abdullahi Bala](https://scholar.google.com/citations?user=EPv13M8AAAAJ&hl=en). My work broadly covers intelligent autonomous systems and their deployment in resource-constrained environments.
 
 My current research sits at the intersection of robust perception and principled reasoning under uncertainty, specifically in settings where conventional sensor assumptions do not hold. This ranges from occlusion-aware object detection on budget compute, to benchmarking vision and path-planning architectures against the harsh realities of unstructured environments. The organizing question across all of it is the gap between what a system can do under controlled evaluation and what it can reliably do when deployed in the uncertainties of the real world.
 
@@ -31,15 +31,17 @@ Long term, I intend to contribute to the frontiers of robotics generalization an
 
 - *Oct. 2026*: Our paper [Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues](https://arxiv.org/abs/2611.06899) was accepted as a poster at the [NeurIPS 2026 Workshop on GlobalSouthAI](https://neurips.cc/virtual/2026/loc/sydney/162752).
 
+- *Oct. 2026*: Our paper [Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues](https://arxiv.org/abs/2611.06899) was accepted as a poster at the [NeurIPS 2026 Workshop on GlobalSouthAI](https://neurips.cc/virtual/2026/loc/sydney/162752).
+
 - *Aug. 2026*: Presented a poster on "Adaptive Low-Light Enhancement for Road Anomaly Detection: A Multi-Architecture Benchmark and Edge Deployment Study" at Deep Learning Indaba 2026.
 
 - *Jun. 2026*: Our poster on [A Stone Against Goliath: Beating Occlusion Without LiDAR on Resource-Constrained Robots](https://icml.cc/virtual/2026/76538) was accepted at the WiML Symposium, ICML 2026.
 
 - *Jun. 2026*: Will be delivering a short talk at [PyCon Africa 2026](https://africa.pycon.org/), Kampala, Uganda on "Deploying Intelligence at the Edge: Building Real-World Perception Systems with Python on Constrained Hardware."
 
-- *Jun. 2026*: Served as a panelist at the Africa Robotics Network Community Building Program, ICRA 2026, Vienna.
+- *Jun. 2026*: Served as a panelist at the Africa Robotics Network Community Building Program, ICRA 2026, Vienna.       
 
-- *May. 2026*: Paper and poster accepted at Deep Learning IndabaX Nigeria 2026.
+- *May. 2026*: Paper and poster accepted at Deep Learning IndabaX Nigeria 2026.          
 
 - *Apr. 2026*: Awarded the [ROSCon 2026 Diversity Scholarship](https://roscon.ros.org/2026/) for fully sponsored participation at ROSCon 2026, Toronto — one of only 3 Nigerians selected globally.
 
@@ -49,7 +51,7 @@ Long term, I intend to contribute to the frontiers of robotics generalization an
 
 - *Jan. 2026*: Delivered a departmental lecture on research consistency and long-term academic development.
 
-- *Jun. 2025*: Contributed to the development of a machine-learning-based anxiety detection system under the [Green Wireless Networking Group](https://www.researchgate.net/scientific-contributions/Elizabeth-N-Onwuka-2120992756), focusing on physiological signal acquisition and real-time inference.
+- *Jun. 2025*: Contributed to the development of a machine-learning-based anxiety detection system under the Green Wireless Networking Group, focusing on physiological signal acquisition and real-time inference.
 
 - *Dec. 2024*: Appointed Technical Lead of the [FUTMinna MATLAB Student Community, FUTMinna](https://www.linkedin.com/company/futminna-matlab-space/).
 
@@ -294,7 +296,7 @@ The roles below is that conviction made concrete.
 <div class="slideshow-container" data-id="waaw">
   <div class="slides-wrapper">
     <div class="slide active">
-      <img src="/images/community/waaw-1.jpg" alt="Facilitating a WAAW Session" />
+      <img src="/images/community/waaw-1.jpg" alt="Facilitating a WAAW Session" /> 
     </div>
     <div class="slide">
       <img src="/images/community/waaw-2.jpg" alt="Taking a Programming Lesson" />
@@ -512,5 +514,5 @@ Object.keys(slideshows).forEach(id => {
 </script>
 
 <div style="margin-top: 3em; padding-top: 1em; border-top: 1px solid #e0e0e0; color: #7a8288; font-size: 0.85em;">
-  Last updated: September 2026 &nbsp;·&nbsp; Obed Honour Eje
+  Last updated: November 2026 &nbsp;·&nbsp; Obed Honour Eje
 </div>
