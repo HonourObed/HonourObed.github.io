@@ -20,16 +20,15 @@ redirect_from:
 # About Me
 Hey, I'm Obed Honour Eje, a final-year Mechatronics Engineering undergraduate at the Federal University of Technology Minna, Nigeria.
 
-I'm currently an Independent Researcher at [ML Collective](https://mlcollective.org/) and a Research Intern at the [Advanced Engineering Innovation Research Group](https://aeirg.com.ng/), FUTMinna, under [Dr. Taliha Folorunsho](https://scholar.google.com/citations?user=WeMXps0AAAAJ&hl=en) and [Dr. Jibril Abdullahi Bala](https://scholar.google.com/citations?user=EPv13M8AAAAJ&hl=en). My work broadly covers intelligent autonomous systems and their deployment in resource-constrained environments.
+I'm currently an Independent Researcher at [ML Collective](https://mlcollective.org/), where my work centers on monocular geometric reasoning and occlusion detection, helping robots recognize when visual observations become unreliable. I also serve as a Research Intern at the [Advanced Engineering Innovation Research Group](https://aeirg.com.ng/), FUTMinna, under [Dr. Taliha Folorunso](https://scholar.google.com/citations?user=WeMXps0AAAAJ&hl=en) and [Dr. Jibril Abdullahi Bala](https://scholar.google.com/citations?user=EPv13M8AAAAJ&hl=en), working on autonomous navigation and reliable robotic systems in unstructured, resource-constrained environments.
 
-My current research sits at the intersection of robust perception and principled reasoning under uncertainty, specifically in settings where conventional sensor assumptions do not hold. This ranges from occlusion-aware object detection on budget compute, to benchmarking vision and path-planning architectures against the harsh realities of unstructured environments. The organizing question across all of it is the gap between what a system can do under controlled evaluation and what it can reliably do when deployed in the uncertainties of the real world.
+Broadly, my research interests sit across spatial and geometric representation learning, robust robotic perception, and uncertainty-aware autonomy. The organizing question across all of it is how to close the gap between what a system achieves under controlled evaluation and what it can reliably do when deployed in the messy, unpredictable conditions of the real world.
 
-Long term, I intend to contribute to the frontiers of robotics generalization and human-robot interaction. I intend to establish my own research lab and work on the questions that sit at that boundary.
-
+Long term, I hope to push the frontiers of research in robotics generalization: developing spatial representations and decision-making frameworks that allow autonomous systems to adapt reliably across unfamiliar environments and tasks.
 
 # News
 
-- *Oct. 2026*: Our paper [Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues](https://arxiv.org/abs/2611.06899) was accepted as a poster at the [NeurIPS 2026 Workshop on GlobalSouthAI](https://neurips.cc/virtual/2026/loc/sydney/162752).
+- *Oct. 2026*: Our paper [Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocular Distance Cues](https://arxiv.org/abs/2611.06899) was accepted at the [NeurIPS 2026 Workshop on GlobalSouthAI](https://neurips.cc/virtual/2026/loc/sydney/162752).
 
 - *Aug. 2026*: Presented a poster on "Adaptive Low-Light Enhancement for Road Anomaly Detection: A Multi-Architecture Benchmark and Edge Deployment Study" at Deep Learning Indaba 2026.
 
